@@ -1,25 +1,21 @@
 ### fizyxbt
 
-Software developer focused on reliable tools, open-source maintenance and practical security work.
+Software developer focused on practical fixes, reliable tooling and security-minded improvements.
 
-I prefer small, useful changes: fixing broken flows, tightening tests, improving documentation and helping issues move toward a clear resolution.
+I contribute to open-source projects by working on small, focused changes with clear outcomes. Most of my work is around debugging, writing reproducible issue reports, improving tests, cleaning up documentation and helping maintainers move issues toward resolution.
 
-#### Current focus
+#### Areas of interest
 
-- Rust and systems-oriented code
+- Rust and systems-oriented development
 - Developer tooling and automation
-- Security-minded reviews
-- Reproducible bug reports and focused fixes
+- Security reviews and hardening
+- Reproducible bug reports
+- Test reliability and CI cleanup
 
-#### Open-source work
+#### Open-source approach
 
-[![GitHub followers](https://img.shields.io/github/followers/fizyxbt?style=flat&label=Followers)](https://github.com/fizyxbt?tab=followers)
-[![Issues](https://img.shields.io/badge/Issues-reproducible%20reports-informational?style=flat)](https://github.com/issues)
-[![Pull requests](https://img.shields.io/badge/Pull%20requests-focused%20fixes-informational?style=flat)](https://github.com/pulls)
-[![Profile views](https://komarev.com/ghpvc/?username=fizyxbt&style=flat&label=Views)](https://github.com/fizyxbt)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=fizyxbt&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&rank_icon=github)
+I value pull requests that are easy to review, limited in scope and backed by a clear reason. Good maintenance work is often not loud. It is careful, practical and useful.
 
 #### Contact
 
-Open an issue or discussion on a relevant repository when there is a concrete bug, reproduction or patch to review.
+For project-specific questions, please open an issue, discussion or pull request in the relevant repository.
